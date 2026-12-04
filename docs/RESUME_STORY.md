@@ -2,7 +2,7 @@
 
 ## 專案定位
 
-**MedHarnessBench｜臨床 LLM 智能體評測與實驗工程**
+**AgentEvalLab｜臨床 LLM 智能體評測與實驗工程**
 
 可展示的能力是把模型呼叫做成可重現的應用流程：資料邊界、結構化輸出、
 多種 agent harness 整合、失敗追蹤、盲測與事後評分。
@@ -12,7 +12,7 @@
 
 ## 中文履歷條目
 
-**MedHarnessBench — LLM Agent 評測與實驗工程｜Python、MCP、SQLite、pytest、uv**
+**AgentEvalLab — LLM Agent 評測與實驗工程｜Python、MCP、SQLite、pytest、uv**
 
 - 建置並整合多回合臨床智能體評測流程，在本機以 15 位病患、325 回合回溯資料進行實驗，
   串接模型 API 與多種 CLI harness，統一輸出結構化動作軌跡與評分產物。
@@ -25,7 +25,7 @@
 
 ## English résumé version
 
-**MedHarnessBench — LLM Agent Evaluation Engineering**
+**AgentEvalLab — LLM Agent Evaluation Engineering**
 
 - Built and integrated a multi-turn clinical agent evaluation workflow across a
   local retrospective corpus of 15 patient episodes and 325 decision turns,

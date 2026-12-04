@@ -1,4 +1,4 @@
-# MedHarnessBench
+# AgentEvalLab
 
 **Traceable evaluation for clinical LLM agents: from patient timelines to independent tests and interpretable scorecards.**
 
@@ -19,7 +19,7 @@ what was available at the time. An evaluator also needs to distinguish a missing
 action, an unmatched recommendation, an invalid response, and a provider error.
 Combining those failures into one number makes model comparisons hard to trust.
 
-MedHarnessBench separates these concerns into two connected evaluation paths:
+AgentEvalLab separates these concerns into two connected evaluation paths:
 
 - **Multi-turn actions:** cutoff-safe episode views, structured action responses,
   optional MCP access, and deterministic or model-backed scoring.

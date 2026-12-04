@@ -1,5 +1,8 @@
 # Development
 
+The public project is named AgentEvalLab. Python imports and existing CLI module
+paths retain `medharnessbench` for compatibility with the original ZIP code.
+
 Python 3.12+ and uv are required. Install dependencies with `uv sync --group dev`.
 The lockfile is versioned for reproducible installation; update it together with
 pyproject.toml when changing dependencies.

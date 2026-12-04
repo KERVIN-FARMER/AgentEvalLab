@@ -1,4 +1,4 @@
-# Project case study: making clinical agent evaluation inspectable
+# AgentEvalLab case study: making clinical agent evaluation inspectable
 
 ## Problem
 

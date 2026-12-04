@@ -1,0 +1,30 @@
+{
+  "patient_id": "synthetic_demo",
+  "model": "scripted-demo-no-model",
+  "protocol_version": "blind-independent-option-reason-v2",
+  "test_mode": "question_only",
+  "contexts_sha256": null,
+  "response_format": {
+    "answer": "A|B|C|D",
+    "brief_reason": "1-400 characters"
+  },
+  "protocol": "Independent requests; only each question stem and its frozen options were supplied.",
+  "questions_sha256": "2c46ca2424b19cf7414ae8fc0b11b33b365cea3e745d31c2c3dc98bd174fb23b",
+  "answers": [
+    {
+      "turn_id": 1,
+      "answer": "A",
+      "response_status": "valid_choice",
+      "brief_reason": "Scripted synthetic demonstration; no model was called."
+    }
+  ],
+  "num_items": 1,
+  "num_attempted": 1,
+  "num_omitted": 0,
+  "num_valid_responses": 1,
+  "num_timeouts": 0,
+  "num_invalid_responses": 0,
+  "num_errors": 0,
+  "num_interrupted": 0,
+  "complete": true
+}

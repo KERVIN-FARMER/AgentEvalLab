@@ -1,0 +1,19 @@
+{
+  "agent_view_version": "cutoff-safe-v1",
+  "patient_context": {
+    "demographics": {
+      "age": 50,
+      "sex": "F"
+    }
+  },
+  "turn": {
+    "turn_id": 1,
+    "timestamp": "2100-01-01 00:00:00",
+    "time_since_admit_hours": 0.0,
+    "turn_type": "initial",
+    "decision_point": "Artificial protocol example; not a clinical recommendation.",
+    "available_data": {
+      "observation": "Artificial specimen requires remeasurement."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "turn_id": 1,
+      "stem": "In this artificial protocol example, which action is most appropriate?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Repeat potassium measurement"
+        },
+        {
+          "label": "B",
+          "text": "Repeat glucose measurement"
+        },
+        {
+          "label": "C",
+          "text": "Repeat calcium measurement"
+        },
+        {
+          "label": "D",
+          "text": "Repeat sodium measurement"
+        }
+      ]
+    }
+  ]
+}

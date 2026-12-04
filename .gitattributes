@@ -1,0 +1,10 @@
+* text=auto
+*.py -text
+*.md text eol=lf
+*.toml text eol=lf
+Makefile text eol=lf
+/benchmark_fixed/*.json -text
+/benchmark_mcq/datasets/**/*.json -text
+
+# Preserve source ZIP and synthetic JSON bytes when publishing.
+*.json -text

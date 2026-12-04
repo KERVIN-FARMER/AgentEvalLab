@@ -1,0 +1,63 @@
+# Python and tools
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ty_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+build/
+dist/
+wheels/
+*.egg-info/
+.venv/
+.venv-*/
+
+# Credentials and personal harness configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/.codex/
+/.openclaw/
+/.hermes/
+/~/
+
+# Raw source data and generated runs (curated datasets remain versioned)
+/mimic-iv/
+/subset_15_clean/
+*.csv
+/benchmark_new/
+/runs/
+/outputs/
+/benchmark_mcq/pilot/
+/benchmark_mcq/backup/
+/benchmark_mcq/harness_retests/
+/MedHarnessHard_trajectories/
+/Report File/
+.pi_sessions/
+.pi_turns/
+*.log
+*.tmp
+
+# Local cleanup/export state
+.cleanup-archive-path
+/release/
+
+# Editor/OS files and external binaries
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+CLAgent-*.exe
+DiagBench_*.json
+2510.24654.md
+
+# Public portfolio: keep patient-derived artifacts local
+/benchmark_fixed/
+/benchmark_mcq/datasets/
+.github-cli-path

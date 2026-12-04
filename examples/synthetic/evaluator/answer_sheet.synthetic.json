@@ -1,0 +1,25 @@
+{
+  "schema": "mcq-answer-sheet-v1",
+  "patient_id": "synthetic_demo",
+  "questions_sha256": "2c46ca2424b19cf7414ae8fc0b11b33b365cea3e745d31c2c3dc98bd174fb23b",
+  "position_seed": 1,
+  "scoring_basis": "exact retrospective-label agreement; not clinical accuracy",
+  "clinical_review": "Not clinically adjudicated; surface flags do not certify item validity.",
+  "items": [
+    {
+      "turn_id": 1,
+      "correct_option": "A",
+      "selected_gt_action_exact": "Repeat potassium measurement",
+      "key_option_text": "Repeat potassium measurement"
+    }
+  ],
+  "item_reviews": [
+    {
+      "turn_id": 1,
+      "surface_flags": [],
+      "review_status": "not_audited",
+      "audit_matches_current_item": null,
+      "manual_curation": null
+    }
+  ]
+}

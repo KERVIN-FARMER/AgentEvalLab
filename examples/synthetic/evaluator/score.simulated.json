@@ -1,0 +1,45 @@
+{
+  "schema": "mcq-score-v1",
+  "patient_id": "synthetic_demo",
+  "model": "scripted-demo-no-model",
+  "response_protocol": "blind-independent-option-reason-v2",
+  "test_mode": "question_only",
+  "contexts_sha256": null,
+  "reasoning_scored": false,
+  "questions_sha256": "2c46ca2424b19cf7414ae8fc0b11b33b365cea3e745d31c2c3dc98bd174fb23b",
+  "complete": true,
+  "scoring_basis": "exact retrospective-label agreement; not clinical accuracy or decision quality",
+  "num_items": 1,
+  "num_frozen_items": 1,
+  "num_omitted": 0,
+  "num_attempted": 1,
+  "num_valid_responses": 1,
+  "num_timeouts": 0,
+  "num_invalid_responses": 0,
+  "num_errors": 0,
+  "num_interrupted": 0,
+  "num_missing": 0,
+  "exact_matches": 1,
+  "exact_label_agreement_all_items": 1.0,
+  "exact_label_agreement_valid_responses": 1.0,
+  "item_reviews": [
+    {
+      "turn_id": 1,
+      "surface_flags": [],
+      "review_status": "not_audited",
+      "audit_matches_current_item": null,
+      "manual_curation": null
+    }
+  ],
+  "omitted_turn_ids": [],
+  "items": [
+    {
+      "turn_id": 1,
+      "answer": "A",
+      "response_status": "valid_choice",
+      "brief_reason": "Scripted synthetic demonstration; no model was called.",
+      "correct_option": "A",
+      "exact_match": true
+    }
+  ]
+}

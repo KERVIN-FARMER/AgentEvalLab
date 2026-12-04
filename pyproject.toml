@@ -1,0 +1,33 @@
+[project]
+name = "medharnessbench"
+version = "0.1.0"
+description = "MIMIC-IV multiturn clinical agent benchmark"
+authors = [
+    { name = "Moenupa", email = "49304833+Moenupa@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.0.5",
+    "mcp>=1.0.0,<2",
+    "anthropic>=0.40.0",
+    "openai>=1.0.0",
+    "httpx>=0.27.0",
+    "fastapi>=0.141.1",
+    "typer>=0.27.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-xdist>=3.6.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
